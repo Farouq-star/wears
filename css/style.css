@@ -1,0 +1,268 @@
+* {
+    margin: 0;
+    padding: 0;
+    font-family: "muli", "sans-serif";
+}
+
+.container{
+    margin: 0px 100px;
+
+}
+.topbar {
+    padding: 20px 0px;
+    font-size: 14px;
+    position: absolute;
+    width: 100%;
+    z-index: 1;
+    /* background: #fff; */
+}
+.topbar .element {
+    display: flex;
+    justify-content: space-between;
+}
+.topbar .element a {
+    color: #000;
+    text-decoration: none;
+    text-transform: uppercase;
+}
+.topbar .element ul{
+    display: flex;
+    list-style: none;
+    gap: 20px;
+}
+.topbar .element ul li a {
+    font-size: 12px;
+    color: #000000;
+}
+.topbar .element .icon{
+    gap: 30px;
+}
+.topbar .element ul li{
+    position: relative;
+}
+.topbar .element ul .acive::before{
+    position: absolute;
+    content: "";
+    width: 100%;
+    height: 2px;
+    background-color: #000;
+    bottom: -10px;
+}
+.topbar .element .drop{
+    display: flex;
+    position: absolute;
+    background: #fff;
+    padding: 20px 10px;
+    width: 150px;
+    flex-direction: column;
+    row-gap: 30px;
+    display: none;
+}
+.topbar .element ul .drop li {
+    margin-bottom: 10px;
+}
+.topbar .element ul .drop a{
+    color: #000;
+}
+.topbar .element ul .drop a:hover{
+    color: #0fb78d;
+}
+.topbar .element ul .active a{
+    color: #000;
+}
+.topbar .element ul .men:hover .drop{
+    display: block;
+    padding: ;
+}
+.topbar .element .icon i {
+   margin-left: 20px;
+}
+.topbar .element .icon span{
+    color: white;
+    background: #000;
+    padding: 5px 7px;
+    border-radius: 50%;
+    font-size: 9px;
+    margin-top: -5px;
+    margin-left: -5px;
+    position: absolute;
+
+
+}
+.bg{
+    width: 100%;
+    height: 100vh;
+    background: url(../images/hero_bg_6.jpg.webp);
+    position: relative;
+    /* align-content: center; */
+    justify-content: center;
+}
+.bg .overlay{
+    background-color: #000000;
+    height: 100vh;
+    width: 100%;
+    opacity: 0.5;
+    position: absolute;                           
+}
+.bg .text{
+    width: 50%;
+    margin-top: 200px;
+    text-align: center;
+    justify-self: center    ;
+    position: absolute;
+    color: white;
+    text-transform: capitalize;
+}
+.bg .text h1{
+    margin-bottom: 50px;
+    font-size: 45px;
+}
+.bg .text a{
+    border: 1px solid #000;
+    padding: 15px 30px;
+    text-decoration: none;
+    color: black;
+    text-transform: uppercase;
+    font-weight: bold;
+    font-size: 12px;
+    transition: .2s ease-in;
+}
+.bg .text a:hover{
+    background-color: #000;
+    color: #fff;
+}
+.bg .text br{
+    color: #0fb78d;
+}
+.about{
+    padding: 30px 0px;
+    background-color: #f8f9fa;
+}
+.about .element {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(20rem, 3fr));
+}
+.about .element .card{
+    background: white;
+    padding: 20px;
+    text-align: center;
+    width: 80%;
+    margin: 10px auto;
+}
+.about .elemnt .card i {
+    font-size: 30px;
+}
+.about .elemnt .card h3 {
+    margin: 10px 0px;
+    text-transform: uppercase;
+}
+.about .elemnt .card p{
+    color: #b3b3b3;
+
+}
+.product{
+    padding: 50px 0px;
+    background-color: #fff;
+    z-index: 1;
+    position: relative;
+    
+}
+.product .element{
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(15rem, 3fr));
+}
+.product .element .card{
+    width: 300px;
+    box-sizing: border-box;
+    text-align: center;
+}   
+.product .element .card a {
+    text-decoration: none;
+    color: black;
+    text-transform: capitalize;
+}
+.product .element .card .pics{
+    width: 300px;
+    height: 400px;
+
+}
+.product .element .card .pics img{
+    width: inherit;
+    height: inherit;
+
+}
+.product .element .card .price .strike{
+    text-decoration: line-through;
+    margin-right: 10px;
+}
+.footer{
+    position: inherit;
+    background-color: #fff;
+    padding: 50px 0px;
+}
+.footer.element{
+    display: flex;
+    justify-content: center;
+}
+.footer .element .left{
+    display: flex;
+    justify-content: space-between;
+    width: 50%;
+}
+.footer .element h5{
+    margin-bottom: 20px;
+    font-size: 20px;
+    text-transform: capitalize;
+}
+
+.footer .element .left .card ul li{
+    list-style: none;
+    margin: bottom 5px;
+  
+}
+.footer .element .left .card ul li a {
+    text-decoration: none;
+    text-transform: capitalize;
+    color: #000;
+}
+.footer .element form inp{
+    padding: 10px;
+    width: 80%;
+    border: 1px solid #888888;
+    outline: 1px solid black;
+}
+.footer .element form button{
+    padding: 10px;
+    background-color: black;
+    color: #fff;
+    text-transform: uppercase;
+}
+.footer .copyright{
+    text-align: center;
+    margin-top: 20px;
+}
+.footer .copyright a{
+    color: #000;
+    text-transform: capitalize;
+}
+.footer .copyright i{
+    color: rgb(247, 100, 100);
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  @media
